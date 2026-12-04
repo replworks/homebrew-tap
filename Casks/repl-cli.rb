@@ -6,25 +6,25 @@ cask "repl-cli" do
     end
   end
 
-  version "0.9.0"
+  version "0.9.1"
 
   on_macos do
     on_arm do
-      sha256 "8254507361f3992f1192358d0efcb8ecdf208df5e61a8119f1100a4be159a28d"
+      sha256 "c6f73668658b934905a77de93d8fdc38524efd16058e6c3150fff9dfc10a3458"
       url "https://github.com/replworks/repl-cli/releases/download/v#{version}/repl-cli_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "b8cbc939a3ce49869f28576471c174cfac00968401dd8fcb2029faebe7f9e7fd"
+      sha256 "8080a6c11d64b5d0e3f56502a43d20b98de71736925c570686b415516da2eae3"
       url "https://github.com/replworks/repl-cli/releases/download/v#{version}/repl-cli_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "e52798239a0a6bf63e71b8e2e07e6c94413a6876e67bb10a6bd0ce04b9cb0101"
+      sha256 "c8ced8c1ccfb854dde5c9930974f90a3ffe61ca6813070d3b928203824ef74ad"
       url "https://github.com/replworks/repl-cli/releases/download/v#{version}/repl-cli_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "96f00427f12c357ced2b259ae7ac6d7fb7cbb684616cf9ec93db40a6cedaa5f5"
+      sha256 "0279d08044b3b7542e5ee3601f54b4308d4ce3c0e1c5cef1d29f2328a8c953eb"
       url "https://github.com/replworks/repl-cli/releases/download/v#{version}/repl-cli_#{version}_linux_amd64.tar.gz"
     end
   end
